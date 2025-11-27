@@ -4,4 +4,4 @@
 DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" >/dev/null 2>&1 && pwd )"
 
 # Launch the python script with all arguments
-python3 "$DIR/llm_fetch_and_quantize.py" "$@"
+python3 "$DIR/llm_fetch.py" "$@"

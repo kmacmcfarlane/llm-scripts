@@ -50,7 +50,7 @@ def quantize_model(output_dir, reponame, quant_type):
 def read_config():
     """Read configuration from yaml file."""
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    config_path = os.path.join(script_dir, "llm_fetch_and_quantize.yaml")
+    config_path = os.path.join(script_dir, "llm_fetch.yaml")
     if os.path.exists(config_path):
         print(f"Reading configuration from {config_path}")
         with open(config_path, 'r') as f:
